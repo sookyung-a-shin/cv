@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Your Name</span>
+        <span class="brand-title">Professional Title</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">Hello, I’m</p>
+      <h1>Your Name</h1>
+      <p class="hero-title">Professional Title</p>
+      <p class="hero-copy">
+        A short introduction goes here. Use this space to describe your current role,
+        professional interests, and the kind of work you do in two or three sentences.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="cv.html">View CV</a>
+        <a class="text-link" href="contact.html">Get in touch →</a>
+      </div>
+    </section>
+
+    <section class="section container grid-two">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>A little more about me</h2>
+      </div>
+      <div class="prose">
+        <p>
+          This is placeholder text for a short professional biography. You can replace it
+          later with a concise overview of your background, experience, and interests.
+        </p>
+        <p>
+          The site is intentionally simple so that you can update it easily without using
+          a website builder or framework.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="info-card">
+        <div>
+          <span class="label">Currently</span>
+          <strong>Position at Organisation</strong>
+        </div>
+        <div>
+          <span class="label">Based in</span>
+          <strong>City, Country</strong>
+        </div>
+        <div>
+          <span class="label">Focus</span>
+          <strong>Area one · Area two · Area three</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

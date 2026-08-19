@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Your Name</span>
+        <span class="brand-title">Professional Title</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="cv.html">CV</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="page-heading narrow">
+      <p class="eyebrow">Contact</p>
+      <h1>Let’s connect</h1>
+      <p>
+        Replace the placeholder links below with the contact details you would like to make public.
+      </p>
+    </div>
+
+    <section class="contact-list">
+      <a class="contact-card" href="mailto:your.email@example.com">
+        <span class="label">Email</span>
+        <strong>your.email@example.com</strong>
+        <span>Write an email →</span>
+      </a>
+
+      <a class="contact-card" href="#" aria-label="LinkedIn placeholder">
+        <span class="label">LinkedIn</span>
+        <strong>linkedin.com/in/your-profile</strong>
+        <span>View profile →</span>
+      </a>
+
+      <a class="contact-card" href="#" aria-label="Professional profile placeholder">
+        <span class="label">Professional profile</span>
+        <strong>your-profile.example.com</strong>
+        <span>Visit profile →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

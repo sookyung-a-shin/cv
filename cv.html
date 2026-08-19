@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Your Name</span>
+        <span class="brand-title">Professional Title</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="page-heading">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <h1>Experience &amp; background</h1>
+      <p>
+        This page uses placeholder information. Replace each entry with your own content whenever you are ready.
+      </p>
+    </div>
+
+    <section class="cv-section">
+      <h2>Professional Experience</h2>
+
+      <article class="cv-item">
+        <div class="cv-meta">20XX–Present</div>
+        <div>
+          <h3>Current Position</h3>
+          <p class="muted">Organisation · City, Country</p>
+          <p>Brief description of your role, responsibilities, and key areas of work.</p>
+        </div>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">20XX–20XX</div>
+        <div>
+          <h3>Previous Position</h3>
+          <p class="muted">Organisation · City, Country</p>
+          <p>Brief description of the position and relevant achievements or responsibilities.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+
+      <article class="cv-item">
+        <div class="cv-meta">20XX–20XX</div>
+        <div>
+          <h3>Degree or Qualification</h3>
+          <p class="muted">University or Institution</p>
+          <p>Optional short description, specialisation, thesis topic, or distinction.</p>
+        </div>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-meta">20XX–20XX</div>
+        <div>
+          <h3>Degree or Qualification</h3>
+          <p class="muted">University or Institution</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills &amp; Expertise</h2>
+      <div class="tag-list">
+        <span>Area of expertise</span>
+        <span>Project management</span>
+        <span>Communication</span>
+        <span>Research</span>
+        <span>Strategy</span>
+        <span>Collaboration</span>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Selected Activities</h2>
+      <article class="cv-item">
+        <div class="cv-meta">20XX</div>
+        <div>
+          <h3>Professional Activity or Project</h3>
+          <p>Short description of an additional activity, project, award, publication, or service role.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
